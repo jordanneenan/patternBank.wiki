@@ -1,0 +1,1 @@
+Rows are the most useful aspect of Pattern Bank. They are the most commonly used patterns found in websites and most have several different versions which can be changed using a single class on the parent layer.
