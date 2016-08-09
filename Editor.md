@@ -1,0 +1,1 @@
+The editor is a javascript tool that sits on top of the style guide. It allows for real time modification of all of the elements and rows in Pattern Banks. These styles can be saved, loaded, and exported as a Sass config.
