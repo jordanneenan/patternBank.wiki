@@ -1,0 +1,1 @@
+The config is a Sass file containing variables that quickly let the developer add the general styles to the site. These variables control colours, typography, spacing and layout. These filter down through all of the rows and make sure the whole site follows a consistent form.
