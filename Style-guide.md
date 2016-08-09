@@ -1,0 +1,1 @@
+The style guide is a page with all of the elements and rows on a single page. This makes it easy for the developer to quickly amend the config and the row styles to make Pattern Bank fit any given design. Along with the editor, this can be done instantly - and can even be used by a designer to provide the initial Sass config file.
