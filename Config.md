@@ -7,8 +7,10 @@ The config file can be found in the Pattern Bank theme directory, in sass/_confi
 * $contentConstraint - this can be a percentage, em, rem, or pixel value. This variable sets the maximum width of the content within the row.
 
 * $gutter - This controls the horizontal spacing
-** $gutterHalf
-** $gutterDouble
+* $gutterHalf
+* $gutterDouble
+
+
 * $spacing
 
 * $mediaSmallDesktop
