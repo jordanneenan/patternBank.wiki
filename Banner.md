@@ -17,7 +17,7 @@ To include the carousel in a template, add:
 
 	include_once(ABSPATH .'wp-content/themes/patternBank/rows/banner/banner.php');
 
-	callBanner();
+	callBanner(get_queried_object_id());
 
 The 'get_queried_object_id()' is a WordPress function that retrieves the ID of the page, archive or post to use in the ACF repeater. This may not actually be needed...it depends on the situation, but it added for bullet proofing.
 
