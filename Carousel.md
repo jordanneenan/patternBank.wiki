@@ -8,6 +8,6 @@ The carousel row makes use of the [Slick Carousel jQuery plugin](http://kenwheel
 
 The carousel always displays at full height - so a fixed height adjustment will have to be added in the Sass file if needed.
 
-**Settings**
+### Settings
 Added to the '.carousel' parent element.
 * 'left-align' - align the title, copy and button to the left of the slide
