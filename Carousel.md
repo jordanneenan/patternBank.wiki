@@ -17,7 +17,13 @@ Added to the '.carousel' parent element.
 
 ### Usage
 To include the carousel in a template, add:
-`<?php
+
+
+
 	include_once(ABSPATH .'wp-content/themes/patternBank/rows/carousel/carousel.php');
+
 	callCarousel(get_queried_object_id());
-?>`
+
+The 'get_queried_object_id()' is a WordPress function that retrieves the ID of the page, archive or post to use in the ACF repeater.
+
+The ACF field that needs adding to your page or post is called 'Carousel' - and is a simple repeater.
