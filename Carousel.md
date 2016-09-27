@@ -1,0 +1,1 @@
+![Carouseol mockup](http://i.imgur.com/5UhJi46.png)
