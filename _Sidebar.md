@@ -7,3 +7,4 @@
 * [[Carousel]]
 * [[Banner]]
 * [[Collapsed-copy]]
+* [[Article-filter]]
