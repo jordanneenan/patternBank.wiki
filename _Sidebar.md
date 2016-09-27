@@ -3,4 +3,5 @@
 ## **[[Config]]**
 
 ## **[[Rows]]**
+* [[Header]]
 * [[Carousel]]
