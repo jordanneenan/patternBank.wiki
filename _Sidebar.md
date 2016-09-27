@@ -5,3 +5,4 @@
 ## **[[Rows]]**
 * [[Header]]
 * [[Carousel]]
+* [[Banner]]
