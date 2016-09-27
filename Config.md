@@ -27,9 +27,14 @@ These media queries set a base set of general device sizes. Use these for non-sp
 * $white - adjust the base white.
 
 These colours are give a highlighted and shadowed variable in sass/_colours.scss. For example, the primary colour also has $primaryHighlight and $primaryShadow.
-* $primary - primary colour. * $secondary - secondary colour. * $tertiary - tertiary colour.
+* $primary - primary colour. 
+* $secondary - secondary colour. 
+* $tertiary - tertiary colour.
 
-* $darkGrey * $grey * $lightGrey
+
+* $darkGrey 
+* $grey 
+* $lightGrey
 
 
 ###Misc
