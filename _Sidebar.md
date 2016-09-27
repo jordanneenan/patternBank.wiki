@@ -6,3 +6,4 @@
 * [[Header]]
 * [[Carousel]]
 * [[Banner]]
+* [[Collapsed-copy]]
