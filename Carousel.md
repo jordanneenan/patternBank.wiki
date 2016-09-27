@@ -6,7 +6,7 @@ The Sass file can be found in /sass/rows/_carousel.scss
 
 The carousel row makes use of the [Slick Carousel jQuery plugin](http://kenwheeler.github.io/slick/). You will find the carousel config in /js/rows/carousel.js - where you can change the delay time, animation speed, removing the pips and arrows, and callback functions.
 
-The carousel always displays at full height - so a fixed height adjustment will have to be added in the Sass file if needed. To do this, simply change the '$carouselHeight' variable in the carousel Sass file. It is likely that this variable will need to be updated for each screen resolution.
+The carousel always displays at full viewport height - so a fixed height adjustment will have to be added in the Sass file if needed. To do this, simply change the '$carouselHeight' variable in the carousel Sass file. It is likely that this variable will need to be updated for each screen resolution.
 
 
 ### Settings
