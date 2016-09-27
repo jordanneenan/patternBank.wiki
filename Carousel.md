@@ -7,3 +7,7 @@ The Sass file can be found in /sass/rows/_carousel.scss
 The carousel row makes use of the [Slick Carousel jQuery plugin](http://kenwheeler.github.io/slick/). You will find the carousel config in /js/rows/carousel.js - where you can change the delay time, animation speed, removing the pips and arrows, and callback functions.
 
 The carousel always displays at full height - so a fixed height adjustment will have to be added in the Sass file if needed.
+
+**Settings**
+Added to the '.carousel' parent element.
+* 'left-align' - align the title, copy and button to the left of the slide
