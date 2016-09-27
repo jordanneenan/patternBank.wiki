@@ -11,4 +11,13 @@ The carousel always displays at full viewport height - so a fixed height adjustm
 
 ### Settings
 Added to the '.carousel' parent element.
+
 * 'left-align' - align the title, copy and button to the left of the slide
+
+
+### Usage
+To include the carousel in a template, add:
+`<?php
+	include_once(ABSPATH .'wp-content/themes/patternBank/rows/carousel/carousel.php');
+	callCarousel(get_queried_object_id());
+?>`
