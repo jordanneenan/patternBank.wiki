@@ -4,7 +4,7 @@ The PHP for each individual row can be found in /rows, there is also a 'rows' di
 
 Each row can be added via its PHP function, which will accept variables to add modifiers and content from ACF.
 
-### **[[List of rows]]**
+### **List of rows**
 * [[Header]]
 * [[Carousel]]
 * [[Banner]]
