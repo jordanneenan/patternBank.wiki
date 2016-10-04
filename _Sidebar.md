@@ -8,3 +8,4 @@
 * [[Banner]]
 * [[Collapsed-copy]]
 * [[Article-filter]]
+* [[General-module]]
