@@ -6,6 +6,8 @@ The Sass file can be found in /sass/rows/_general-module.scss
 
 The general module row makes use of the [Masonry jQuery plugin](http://masonry.desandro.com/). You will find the carousel config in /js/rows/general-module.js.
 
+The general module is built in such a way that each element can be added or removed, and reordered and still work within the module. This makes it very versatile in that it can be used outside of a columnar layout - such as as a module within a sidebar.
+
 
 ### Settings
 Added to the '.general_modules' parent element.
