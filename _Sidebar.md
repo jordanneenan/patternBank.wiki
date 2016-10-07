@@ -9,3 +9,4 @@
 * [[Collapsed-copy]]
 * [[Article-filter]]
 * [[General-module]]
+* [[Image-copy]]
