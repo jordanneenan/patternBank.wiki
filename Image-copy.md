@@ -4,7 +4,7 @@ The PHP file for the Image copy row is found in /rows/image_copy/image_copy.php
 
 The Sass file can be found in /sass/rows/_image-copy.scss
 
-The image copy row is one of the more complex rows in Pattern Bank. It allows you to insert a 2 column with each row containing either an image or a copy block (consisting of a title, paragraph and button).
+The image copy row is one of the more complex rows in Pattern Bank. It allows you to insert a 2 column layout with each column containing either an image or a copy block (consisting of a title, paragraph and button).
 
 The layout options are copy/image, image/copy, image/image, and copy/copy.
 
