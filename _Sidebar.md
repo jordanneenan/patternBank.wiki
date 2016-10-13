@@ -7,7 +7,7 @@
 * [[Carousel]]
 * [[Banner]]
 * [[Collapsed-copy]]
-* [[Article-filter]]
+* [[Article-list]]
 * [[General-module]]
 * [[Image-copy]]
 * [[Forms]]
