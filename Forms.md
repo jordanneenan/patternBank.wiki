@@ -10,3 +10,6 @@ To include a form in a template, add:
 	include_once(ABSPATH .'wp-content/themes/patternBank/rows/form/form.php');
 
 	callGravityForm([INT Form ID]);
+
+
+To build a form, go to the 'Forms' Section of the WordPress admin and create a new form. Use that form's ID in the above PHP call to add it to a page.
