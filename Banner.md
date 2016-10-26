@@ -8,6 +8,7 @@ The Sass file can be found in /sass/rows/_banner.scss
 Added to the '.banner' parent element.
 
 * 'left-align' - align the title, copy and button to the left of the slide
+* 'full_height' - will set the banner to viewport height
 
 
 ### Usage
