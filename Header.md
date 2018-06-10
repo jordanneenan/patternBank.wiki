@@ -2,7 +2,7 @@
 
 The header is one of the more complex rows in terms of settings, and the jQuery and Sass behind it.
 
-The PHP file can be found in the these's root directory and is called 'header.php'. It contains links to JS files, the main compiled CSS file, the logo and the Navigation elements.
+The PHP file can be found in the theme's root directory and is called 'header.php'. It contains links to JS files, the main compiled CSS file, the logo and the Navigation elements.
 
 The logo is set as text by default, but will likely need changing manually for most projects.
 
